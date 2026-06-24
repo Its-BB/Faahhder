@@ -1,10 +1,11 @@
 build/
 out/
 .vs/
-.vscode/
 CMakeUserPresets.json
 *.user
 *.suo
 *.faahhderpack
 *.faahhderpack.manifest
 
+config.bat
+node_modules
